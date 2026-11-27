@@ -1,25 +1,25 @@
 {
   "format": 1,
-  "version": "2026.11.09-1953",
-  "game_revision": "b1031d1035e8df3042f601e33d5c1dfab8345d59",
+  "version": "2026.11.27-1937",
+  "game_revision": "4cf0cdfdfa28e2b30c0c7c87b271073fcb7ec062",
   "engines": {
     "번역캐시(DeepL)": 1990,
-    "DeepL": 21364,
+    "DeepL": 21392,
     "직접 고침": 75,
-    "Gemini 다듬기": 2575,
-    "DeepL 초벌+Gemini 스토리": 26933,
+    "Gemini 다듬기": 2576,
+    "DeepL 초벌+Gemini 스토리": 27022,
     "DeepL 스토리": 638,
     "공식 이름 맞춤": 1768
   },
   "files": {
     "operators.tsv": {
-      "count": 3523,
-      "sha256": "17424999ecace27c5dbe507286db8d43ca27f2277a7a772c513efe9d48ca121d",
+      "count": 3082,
+      "sha256": "79b3992d0d4379bdcc2fdb253ed39aa2360ec9ccead783389c942c0a9b1840d4",
       "about": "오퍼레이터: 프로필·파일 자료·음성·모듈"
     },
     "rogue.tsv": {
-      "count": 3065,
-      "sha256": "e44da686173f88cb66c234cc2837c0c4132273d069775f9f128fd49197d29d4e",
+      "count": 3071,
+      "sha256": "b3d75a9e36dd5e36ed8e83cf45d0289b827f7241cbf95d84f84a588b9e34969f",
       "about": "통합전략: 유물·조우·선택지 설명"
     },
     "sandbox.tsv": {
@@ -28,18 +28,18 @@
       "about": "생명연산"
     },
     "events.tsv": {
-      "count": 3268,
-      "sha256": "185a8940b3eb0fbf834c87c772b2f950732e0f3ead9aa03c8bd201c7ead5871f",
+      "count": 2918,
+      "sha256": "1232ab86c49fd65c93d7f037500b1f42dab1535249cc7fb160e52f584b6ba279",
       "about": "이벤트 화면·작전 설명·적 도감"
     },
     "ui.tsv": {
-      "count": 11206,
-      "sha256": "07f15fd44e64fb3f66e94a1e1bf75ffc00f0b2b77067699a49c66e0ea5825476",
+      "count": 10999,
+      "sha256": "5fc7bfbc614b269685ae6f75e14ad3e38efe69ab8c51aace2ebb6849ae7a58fb",
       "about": "그 밖의 화면 글 (메달·상점·기반시설 등)"
     },
     "story.tsv": {
-      "count": 27320,
-      "sha256": "ec81313619aaa93692b8d49c9c1d871260d8d30114e36769457b7d1a39bd7926",
+      "count": 24411,
+      "sha256": "66c4a81b3606f20bf11b8ce3f311838f29e879ecf4c8ed2303db862445ddd848",
       "about": "스토리 (tools/story_pack.py: DeepL 초벌 → Gemini 인물 말투 맞춤)"
     },
     "names.tsv": {
@@ -48,8 +48,8 @@
       "about": "한국 서버에 없는 오퍼레이터 이름: 영문 이름을 한국 서버 표기법으로 (배포자가 손으로 정한다. 도구는 번역하지 않는다)"
     },
     "templates.tsv": {
-      "count": 454,
-      "sha256": "6b97750d3045bed3021ebf0364ea78a1878f99a56647e8dbdec5be5bfc3b6403",
+      "count": 444,
+      "sha256": "003e33f958ba0fbd0759f03e3002dea73ad5df31d47dc10e150d6b18d01c7e1a",
       "about": "숫자가 바뀌는 설명: 스킬·재능·모듈·기반시설·유물. {…} 는 화면 숫자가 들어갈 자리라 지우거나 고치지 말 것"
     }
   }
