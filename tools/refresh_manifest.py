@@ -4,6 +4,8 @@
 manifest 도 같이 바꿔야 한다. 이 저장소의 GitHub Action(.github/workflows/manifest.yml)이 TSV 가 바뀔 때마다 자동으로
 돌린다. 손으로 돌릴 때:  python tools/refresh_manifest.py .
 
+공지 번역(notices.json, manifest 최상위 'notices' 항목)도 sha256·공지 수를 다시 적는다. 공지만 바뀌었으면 판 번호는 그대로 둔다.
+
 파이썬 표준 라이브러리만 쓴다 (번역 프로그램 없이 돈다). 파일 내용은 바꾸지 않고, 형식이 깨진 줄이 있으면 알리고 멈춘다.
 """
 import datetime as dt
@@ -64,6 +66,26 @@ def main() -> int:
         if entry.get("sha256") != digest or entry.get("count") != count:
             changed.append(f"{name} {entry.get('count', 0):,} → {count:,}줄")
             entry.update(count=count, sha256=digest)
+    tsv_changed = bool(changed)
+    # 공지 번역(notices.json)은 'files' 밖 최상위 'notices' 항목이다 (예전 프로그램이 'files' 의 이름을 모두 TSV 로 본다).
+    # 공지만 바뀐 때는 판 번호를 올리지 않는다: 판이 오르면 예전 프로그램이 받을 것 없는 '새 번역 묶음' 알림을 띄운다
+    notices = manifest.get("notices")
+    if isinstance(notices, dict) and notices.get("file"):
+        full = os.path.join(folder, os.path.basename(notices["file"]))
+        if not os.path.exists(full):
+            manifest.pop("notices")
+            changed.append(f"{notices['file']} 지움")
+        else:
+            try:
+                with open(full, encoding="utf-8") as f:
+                    count = len(json.load(f).get("notices") or [])
+            except (OSError, ValueError, AttributeError) as exc:
+                problems.append(f"{notices['file']}: JSON 을 읽지 못했다 ({exc})")
+                count = None
+            digest = sha256(full)
+            if count is not None and (notices.get("sha256") != digest or notices.get("count") != count):
+                changed.append(f"{notices['file']} 공지 {notices.get('count', 0)} → {count}개")
+                notices.update(count=count, sha256=digest)
     if problems:
         print("형식이 깨진 줄이 있어 manifest 를 바꾸지 않았습니다:")
         print("\n".join(problems[:50]))
@@ -71,7 +93,8 @@ def main() -> int:
     if not changed:
         print("바뀐 파일이 없습니다.")
         return 0
-    manifest["version"] = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).strftime("%Y.%m.%d-%H%M")
+    if tsv_changed:
+        manifest["version"] = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).strftime("%Y.%m.%d-%H%M")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
     print(f"manifest 판 {manifest['version']}: " + ", ".join(changed))
