@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "2026.11.27-1937",
-  "game_revision": "4cf0cdfdfa28e2b30c0c7c87b271073fcb7ec062",
+  "version": "2026.12.01-1928",
+  "game_revision": "50489b289cc4283a6a2fa00d5ab543de3b190b33",
   "engines": {
     "번역캐시(DeepL)": 1990,
     "DeepL": 21392,
@@ -28,14 +28,19 @@
       "about": "생명연산"
     },
     "events.tsv": {
-      "count": 2918,
-      "sha256": "1232ab86c49fd65c93d7f037500b1f42dab1535249cc7fb160e52f584b6ba279",
+      "count": 2868,
+      "sha256": "5c946dbdf5f1dce07b194d8584a8b0d9cb29d9247052d9afdec7b3cd7cf44159",
       "about": "이벤트 화면·작전 설명·적 도감"
     },
     "ui.tsv": {
       "count": 10999,
       "sha256": "5fc7bfbc614b269685ae6f75e14ad3e38efe69ab8c51aace2ebb6849ae7a58fb",
       "about": "그 밖의 화면 글 (메달·상점·기반시설 등)"
+    },
+    "templates.tsv": {
+      "count": 444,
+      "sha256": "003e33f958ba0fbd0759f03e3002dea73ad5df31d47dc10e150d6b18d01c7e1a",
+      "about": "숫자가 바뀌는 설명: 스킬·재능·모듈·기반시설·유물. {…} 는 화면 숫자가 들어갈 자리라 지우거나 고치지 말 것"
     },
     "story.tsv": {
       "count": 24411,
@@ -46,11 +51,6 @@
       "count": 20,
       "sha256": "766ffa6297353cf28f3410df63ed4409e60af7a2e8ea5fb2cf3179e6ef61ab6f",
       "about": "한국 서버에 없는 오퍼레이터 이름: 영문 이름을 한국 서버 표기법으로 (배포자가 손으로 정한다. 도구는 번역하지 않는다)"
-    },
-    "templates.tsv": {
-      "count": 444,
-      "sha256": "003e33f958ba0fbd0759f03e3002dea73ad5df31d47dc10e150d6b18d01c7e1a",
-      "about": "숫자가 바뀌는 설명: 스킬·재능·모듈·기반시설·유물. {…} 는 화면 숫자가 들어갈 자리라 지우거나 고치지 말 것"
     }
   }
 }
