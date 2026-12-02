@@ -1,25 +1,25 @@
 {
   "format": 1,
-  "version": "2026.12.01-1928",
-  "game_revision": "50489b289cc4283a6a2fa00d5ab543de3b190b33",
+  "version": "2026.12.02-2058",
+  "game_revision": "b9521921316b3796a4c5a3ea62a41dcb91967b37",
   "engines": {
     "번역캐시(DeepL)": 1990,
-    "DeepL": 21392,
+    "DeepL": 22164,
     "직접 고침": 75,
-    "Gemini 다듬기": 2576,
-    "DeepL 초벌+Gemini 스토리": 27022,
-    "DeepL 스토리": 638,
+    "Gemini 다듬기": 2595,
+    "DeepL 초벌+Gemini 스토리": 30834,
+    "DeepL 스토리": 680,
     "공식 이름 맞춤": 1768
   },
   "files": {
     "operators.tsv": {
-      "count": 3082,
-      "sha256": "79b3992d0d4379bdcc2fdb253ed39aa2360ec9ccead783389c942c0a9b1840d4",
+      "count": 3441,
+      "sha256": "a50bb00307ea1895a0174a0a6fd5f37357907283f628898d13a2978887cebdb8",
       "about": "오퍼레이터: 프로필·파일 자료·음성·모듈"
     },
     "rogue.tsv": {
-      "count": 3071,
-      "sha256": "b3d75a9e36dd5e36ed8e83cf45d0289b827f7241cbf95d84f84a588b9e34969f",
+      "count": 3072,
+      "sha256": "2fa3b2e1888ce3bf389104cf7ae4e4866ce923441656b08541f10b008b38360d",
       "about": "통합전략: 유물·조우·선택지 설명"
     },
     "sandbox.tsv": {
@@ -28,36 +28,36 @@
       "about": "생명연산"
     },
     "events.tsv": {
-      "count": 2868,
-      "sha256": "5c946dbdf5f1dce07b194d8584a8b0d9cb29d9247052d9afdec7b3cd7cf44159",
+      "count": 2931,
+      "sha256": "fd2c0e7c5795ac696e643f4a3809b8dfb017041d9cf325f67dbf605a8154729b",
       "about": "이벤트 화면·작전 설명·적 도감"
     },
     "ui.tsv": {
-      "count": 10999,
-      "sha256": "5fc7bfbc614b269685ae6f75e14ad3e38efe69ab8c51aace2ebb6849ae7a58fb",
+      "count": 11328,
+      "sha256": "8fab0f73827215850a7449795de069e29bf2ad198d0dcae1a6df9b41f67f15c5",
       "about": "그 밖의 화면 글 (메달·상점·기반시설 등)"
     },
-    "templates.tsv": {
-      "count": 444,
-      "sha256": "003e33f958ba0fbd0759f03e3002dea73ad5df31d47dc10e150d6b18d01c7e1a",
-      "about": "숫자가 바뀌는 설명: 스킬·재능·모듈·기반시설·유물. {…} 는 화면 숫자가 들어갈 자리라 지우거나 고치지 말 것"
-    },
     "story.tsv": {
-      "count": 24411,
-      "sha256": "66c4a81b3606f20bf11b8ce3f311838f29e879ecf4c8ed2303db862445ddd848",
+      "count": 28236,
+      "sha256": "ffbc598be433c5e2e495499c3e26dd7e2b99a0316b558b5862717d017e5a5117",
       "about": "스토리 (tools/story_pack.py: DeepL 초벌 → Gemini 인물 말투 맞춤)"
     },
     "names.tsv": {
       "count": 20,
       "sha256": "766ffa6297353cf28f3410df63ed4409e60af7a2e8ea5fb2cf3179e6ef61ab6f",
       "about": "한국 서버에 없는 오퍼레이터 이름: 영문 이름을 한국 서버 표기법으로 (배포자가 손으로 정한다. 도구는 번역하지 않는다)"
+    },
+    "templates.tsv": {
+      "count": 459,
+      "sha256": "92373d5866727ad3736145dced0566b5643c03b9c38a8ff485a47c4f2e14e20b",
+      "about": "숫자가 바뀌는 설명: 스킬·재능·모듈·기반시설·유물. {…} 는 화면 숫자가 들어갈 자리라 지우거나 고치지 말 것"
     }
   },
   "notices": {
     "file": "notices.json",
-    "count": 18,
-    "sha256": "9cffc1a312d299bc9a479bfb03a411494243346b0d2800302bacf0b1439681b6",
-    "updated": "2026-12-01 21:48",
+    "count": 24,
+    "sha256": "39ff7aa7b0bfabaa0290b1c9594404511281d11b4c8039449ceefae200eea187",
+    "updated": "2026-12-02 20:59",
     "about": "게임 공지·패치노트 번역 (배포자가 DeepL 로 번역, 문단마다 [원문, 번역]; 번역이 null 인 문단은 프로그램이 기계 번역)"
   }
 }
