@@ -55,9 +55,9 @@
   },
   "notices": {
     "file": "notices.json",
-    "count": 24,
-    "sha256": "39ff7aa7b0bfabaa0290b1c9594404511281d11b4c8039449ceefae200eea187",
-    "updated": "2026-12-02 20:59",
+    "count": 27,
+    "sha256": "8c5962b67dfc7315d5a6a3e10f8674db5b21579dff46408f67ef47e480097aea",
+    "updated": "2026-12-03 23:08",
     "about": "게임 공지·패치노트 번역 (배포자가 DeepL 로 번역, 문단마다 [원문, 번역]; 번역이 null 인 문단은 프로그램이 기계 번역)"
   }
 }
