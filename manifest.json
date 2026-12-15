@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "version": "2026.12.02-2058",
-  "game_revision": "b9521921316b3796a4c5a3ea62a41dcb91967b37",
+  "version": "2026.12.15-2245",
+  "game_revision": "16e16b9a499d887da24b0d0a3d660d199fa73d66",
   "engines": {
     "번역캐시(DeepL)": 1990,
-    "DeepL": 22164,
+    "DeepL": 22197,
     "직접 고침": 75,
-    "Gemini 다듬기": 2595,
+    "Gemini 다듬기": 2601,
     "DeepL 초벌+Gemini 스토리": 30834,
     "DeepL 스토리": 680,
     "공식 이름 맞춤": 1768
@@ -28,13 +28,13 @@
       "about": "생명연산"
     },
     "events.tsv": {
-      "count": 2931,
-      "sha256": "fd2c0e7c5795ac696e643f4a3809b8dfb017041d9cf325f67dbf605a8154729b",
+      "count": 2946,
+      "sha256": "53263cac0831ecd23c5fe545d1a7c11a8c755c77452fe355faabffa489d15955",
       "about": "이벤트 화면·작전 설명·적 도감"
     },
     "ui.tsv": {
-      "count": 11328,
-      "sha256": "8fab0f73827215850a7449795de069e29bf2ad198d0dcae1a6df9b41f67f15c5",
+      "count": 11326,
+      "sha256": "77557fdc892010d5f369f8eb154c4d58e9f85576b0fe5b4eccb1359b3f1ea807",
       "about": "그 밖의 화면 글 (메달·상점·기반시설 등)"
     },
     "story.tsv": {
@@ -55,9 +55,9 @@
   },
   "notices": {
     "file": "notices.json",
-    "count": 27,
-    "sha256": "8c5962b67dfc7315d5a6a3e10f8674db5b21579dff46408f67ef47e480097aea",
-    "updated": "2026-12-03 23:08",
+    "count": 31,
+    "sha256": "28aa76f685e90aa5b33d929ad2abd834b18bb896f46cd33e320575b11cc1eb3d",
+    "updated": "2026-12-15 22:45",
     "about": "게임 공지·패치노트 번역 (배포자가 DeepL 로 번역, 문단마다 [원문, 번역]; 번역이 null 인 문단은 프로그램이 기계 번역)"
   }
 }
